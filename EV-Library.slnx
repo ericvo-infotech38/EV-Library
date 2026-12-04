@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="EV.Controls/EV.Controls.csproj" />
+  <Project Path="EV.Demo.WinForms/EV.Demo.WinForms.csproj" />
+</Solution>
